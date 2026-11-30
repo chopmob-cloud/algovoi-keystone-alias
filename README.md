@@ -174,3 +174,11 @@ cross-validation, and an Ed25519-sealed receipt chain you re-verify offline with
 ## License
 
 Apache-2.0. Redistribution requires the `NOTICE` attribution (Apache-2.0 4(d)).
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+<!-- related:end -->
